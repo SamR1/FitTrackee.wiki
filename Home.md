@@ -22,15 +22,13 @@ $ https://github.com/SamR1/mpwo.git
 $ cd mpwo
 ```
 
-- Create database:
+- Create the database:
 ```bash
 $ psql -U postgres
 psql (10.4)
 Saisissez « help » pour l'aide.
 
 postgres=# \i mpwo_api/db/create.sql
-DROP DATABASE
-DROP DATABASE
 CREATE DATABASE
 CREATE DATABASE
 CREATE ROLE
@@ -41,7 +39,7 @@ postgres=# \q
 
 - Update **Makefile.config.yml** file if needed and copy/paste the ThunderForest API key value in **Makefile.custom.config.yml** file (see example) 
 
-- Install Python virtualenv, React and related packages and initialize the database:
+- Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
 $ cd mpwo
 $ make install
