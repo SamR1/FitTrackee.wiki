@@ -28,7 +28,11 @@ $ psql -U postgres
 psql (10.4)
 Saisissez « help » pour l'aide.
 
-postgres=# \i mpwo_api/db/create.sql
+postgres=# \i fittrackee_api/db/create.sql
+psql:fittrackee_api/db/create.sql:1: NOTICE:  database "fittrackee" does not exist, skipping
+DROP DATABASE
+psql:fittrackee_api/db/create.sql:2: NOTICE:  database "fittrackee_test" does not exist, skipping
+DROP DATABASE
 CREATE DATABASE
 CREATE DATABASE
 CREATE ROLE
@@ -37,7 +41,7 @@ GRANT
 postgres=# \q
 ```
 
-- Update **Makefile.config.yml** file if needed and copy/paste the ThunderForest API key value in **Makefile.custom.config.yml** file (see example) 
+- Update **Makefile.config.yml** file if needed and copy/paste the **ThunderForest API key** value in **Makefile.custom.config.yml** file (see example) 
 
 - Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
