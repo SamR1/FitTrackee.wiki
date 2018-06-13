@@ -3,6 +3,7 @@ This application is written in Python (API) and Javascript (client):
   - Flask
   - [gpxpy](https://github.com/tkrajina/gpxpy) to parse gpx files
   - [staticmap](https://github.com/komoot/staticmap) to generate a static map image from gpx coordinates
+  - [python-forecast.io](https://github.com/ZeevG/python-forecast.io) to fetch weather data from [Dark Sky](https://darksky.net) (former forecast.io)
 - Client:
   - React/Redux
   - [Leaflet](https://leafletjs.com/) to display map
@@ -14,6 +15,7 @@ This application is written in Python (API) and Javascript (client):
 * Python 3.6+
 * Yarn
 * API key from [ThunderForest](http://thunderforest.com)
+* API key from [Dark Sky](https://darksky.net/dev) [not mandatory]
 
 ### Installation (dev environment)
 - Clone this repo:
@@ -41,7 +43,7 @@ GRANT
 postgres=# \q
 ```
 
-- Update **Makefile.config.yml** file if needed and copy/paste the **ThunderForest API key** value in **Makefile.custom.config.yml** file (see example) 
+- Update **Makefile.config.yml** file if needed and copy/paste the **ThunderForest** and **Dark Sky** API keys value in **Makefile.custom.config.yml** file (see example) 
 
 - Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
