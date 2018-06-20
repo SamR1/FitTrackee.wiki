@@ -13,7 +13,7 @@ This application is written in Python (API) and Javascript (client):
 ### Prerequisites
 * PostgreSQL database
 * Python 3.6+
-* Yarn
+* [Yarn](https://yarnpkg.com) and [serve](https://github.com/zeit/serve)
 * API key from [ThunderForest](http://thunderforest.com)
 * API key from [Dark Sky](https://darksky.net/dev) [not mandatory]
 
@@ -48,15 +48,61 @@ postgres=# \q
 - Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
 $ cd mpwo
-$ make install
+$ make install-dev
 $ make init-db
 ```
 
-- Start the server:
+- Start the server and the client:
 ```bash
 $ make serve
 ```
 Open http://localhost:3000 and login or register
 
 ### Installation (prod environment)
+- Clone this repo:
+```bash
+$ https://github.com/SamR1/mpwo.git
+$ cd mpwo
+```
+
+- Create the database:
+```bash
+$ psql -U postgres
+psql (10.4)
+Saisissez « help » pour l'aide.
+
+postgres=# \i fittrackee_api/db/create.sql
+psql:fittrackee_api/db/create.sql:1: NOTICE:  database "fittrackee" does not exist, skipping
+DROP DATABASE
+psql:fittrackee_api/db/create.sql:2: NOTICE:  database "fittrackee_test" does not exist, skipping
+DROP DATABASE
+CREATE DATABASE
+CREATE DATABASE
+CREATE ROLE
+GRANT
+GRANT
+postgres=# \q
+```
+
+- Update **Makefile.config.yml** file if needed and copy/paste the **ThunderForest** and **Dark Sky** API keys value in **Makefile.custom.config.yml** file (see example) 
+
+- Install Python virtualenv, React and all related packages and initialize the database:
+```bash
+$ cd mpwo
+$ make install
+$ make init-db
+```
+
+- Build the client:
+```bash
+$ make build-client
+```
+
+- Start the server and the client:
+```bash
+$ make run
+```
+Open http://localhost:3000, log in as admin and change the password
+
+### Upgrade
 `TODO`
