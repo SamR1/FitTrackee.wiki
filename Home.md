@@ -20,8 +20,8 @@ This application is written in Python (API) and Javascript (client):
 ### Installation (dev environment)
 - Clone this repo:
 ```bash
-$ https://github.com/SamR1/mpwo.git
-$ cd mpwo
+$ https://github.com/SamR1/FitTrackee.git
+$ cd FitTrackee
 ```
 
 - Create the database:
@@ -47,7 +47,6 @@ postgres=# \q
 
 - Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
-$ cd mpwo
 $ make install-dev
 $ make init-db
 ```
@@ -61,8 +60,8 @@ Open http://localhost:3000 and login or register
 ### Installation (prod environment)
 - Clone this repo:
 ```bash
-$ https://github.com/SamR1/mpwo.git
-$ cd mpwo
+$ https://github.com/SamR1/FitTrackee.git
+$ cd FitTrackee
 ```
 
 - Create the database:
@@ -88,7 +87,6 @@ postgres=# \q
 
 - Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
-$ cd mpwo
 $ make install
 $ make init-db
 ```
