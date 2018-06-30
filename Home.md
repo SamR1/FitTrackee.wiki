@@ -20,7 +20,7 @@ This application is written in Python (API) and Javascript (client):
 ### Installation (dev environment)
 - Clone this repo:
 ```bash
-$ https://github.com/SamR1/FitTrackee.git
+$ git clone https://github.com/SamR1/FitTrackee.git
 $ cd FitTrackee
 ```
 
