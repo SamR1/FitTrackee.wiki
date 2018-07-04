@@ -100,7 +100,7 @@ $ make build-client
 ```bash
 $ make run
 ```
-Open http://localhost:3000, log in as admin and change the password
+Open http://localhost:3000, log in as admin (the password is `mpwoadmin`) and change the password
 
 ### Upgrade
 `TODO`
