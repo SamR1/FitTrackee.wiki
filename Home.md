@@ -9,6 +9,8 @@ This application is written in Python (API) and Javascript (client):
   - [Leaflet](https://leafletjs.com/) to display map
   - [Recharts](https://github.com/recharts/recharts) to display charts with elevation and speed  
 
+Sports and weather icons are made by Freepik from www.flaticon.com.
+
 
 ### Prerequisites
 * PostgreSQL database
