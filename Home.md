@@ -17,7 +17,11 @@ This application is written in Python (API) and Javascript (client):
 * API key from [ThunderForest](http://thunderforest.com)
 * API key from [Dark Sky](https://darksky.net/dev) [not mandatory]
 
-### Installation (dev environment)
+### Installation 
+The following steps describe an installation on Linux systems (tested on Debian and Arch).  
+On other OS, some issues can be encountered and adaptations may be necessary.
+
+#### Dev environment
 - Clone this repo:
 ```bash
 $ git clone https://github.com/SamR1/FitTrackee.git
@@ -55,9 +59,9 @@ $ make init-db
 ```bash
 $ make serve
 ```
-Open http://localhost:3000 and login or register
+Open http://localhost:3000 and login (the email is `admin@example.com` and the password `mpwoadmin`) or register
 
-### Installation (prod environment)
+#### prod environment
 - Clone this repo:
 ```bash
 $ https://github.com/SamR1/FitTrackee.git
@@ -100,7 +104,7 @@ $ make build-client
 ```bash
 $ make run
 ```
-Open http://localhost:3000, log in as admin (the password is `mpwoadmin`) and change the password
+Open http://localhost:3000, log in as admin (the email is `admin@example.com` and the password `mpwoadmin`) and change the password
 
 ### Upgrade
 `TODO`
