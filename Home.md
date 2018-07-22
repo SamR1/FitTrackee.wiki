@@ -63,7 +63,7 @@ $ make serve
 ```
 Open http://localhost:3000 and login (the email is `admin@example.com` and the password `mpwoadmin`) or register
 
-#### prod environment
+#### Prod environment
 - Clone this repo:
 ```bash
 $ https://github.com/SamR1/FitTrackee.git
