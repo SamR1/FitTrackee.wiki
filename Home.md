@@ -64,9 +64,11 @@ $ make serve
 Open http://localhost:3000 and login (the email is `admin@example.com` and the password `mpwoadmin`) or register
 
 #### Prod environment
-- Clone this repo:
+- Download the last release (for now it is the beta release v0.1):
 ```bash
-$ https://github.com/SamR1/FitTrackee.git
+$ wget https://github.com/SamR1/FitTrackee/archive/v0.1.0-beta.tar.gz
+$ tar -xzf v0.1.0-beta.tar.gz
+$ mv FitTrackee-0.1.0-beta FitTrackee
 $ cd FitTrackee
 ```
 
