@@ -14,7 +14,7 @@ Sports and weather icons are made by Freepik from www.flaticon.com.
 
 ### Prerequisites
 * PostgreSQL database
-* Python 3.6+
+* Python 3.7+
 * [Yarn](https://yarnpkg.com) and [serve](https://github.com/zeit/serve)
 * API key from [ThunderForest](http://thunderforest.com)
 * API key from [Dark Sky](https://darksky.net/dev) [not mandatory]
