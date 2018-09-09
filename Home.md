@@ -29,32 +29,12 @@ On other OS, some issues can be encountered and adaptations may be necessary.
 $ git clone https://github.com/SamR1/FitTrackee.git
 $ cd FitTrackee
 ```
-
-- Create the database:
-```bash
-$ psql -U postgres
-psql (10.4)
-Saisissez « help » pour l'aide.
-
-postgres=# \i fittrackee_api/db/create.sql
-psql:fittrackee_api/db/create.sql:1: NOTICE:  database "fittrackee" does not exist, skipping
-DROP DATABASE
-psql:fittrackee_api/db/create.sql:2: NOTICE:  database "fittrackee_test" does not exist, skipping
-DROP DATABASE
-CREATE DATABASE
-CREATE DATABASE
-CREATE ROLE
-GRANT
-GRANT
-postgres=# \q
-```
-
 - Update **Makefile.config.yml** file if needed and copy/paste the **ThunderForest** and **Dark Sky** API keys value in **Makefile.custom.config.yml** file (see example) 
 
 - Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
 $ make install-dev
-$ make init-db
+$ make install-db
 ```
 
 - Start the server and the client:
