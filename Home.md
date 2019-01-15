@@ -29,7 +29,7 @@ On other OS, some issues can be encountered and adaptations may be necessary.
 $ git clone https://github.com/SamR1/FitTrackee.git
 $ cd FitTrackee
 ```
-- Update **Makefile.config.yml** file if needed and copy/paste the **ThunderForest** and **Dark Sky** API keys value in **Makefile.custom.config.yml** file (see example) 
+- Update **Makefile.config** file if needed and copy/paste the **ThunderForest** and **Dark Sky** API keys value in **Makefile.custom.config** file (see example) 
 
 - Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
@@ -71,7 +71,7 @@ GRANT
 postgres=# \q
 ```
 
-- Update **Makefile.config.yml** file if needed and copy/paste the **ThunderForest** and **Dark Sky** API keys value in **Makefile.custom.config.yml** file (see example) 
+- Update **Makefile.config** file if needed and copy/paste the **ThunderForest** and **Dark Sky** API keys value in **Makefile.custom.config** file (see example) 
 
 - Install Python virtualenv, React and all related packages and initialize the database:
 ```bash
