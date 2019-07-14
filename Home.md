@@ -44,11 +44,11 @@ $ make serve
 Open http://localhost:3000 and login (the email is `admin@example.com` and the password `mpwoadmin`) or register
 
 #### Prod environment
-- Download the last release (for now it is the beta release v0.1.1):
+- Download the last release (for now it is the beta release v0.2.0):
 ```bash
-$ wget https://github.com/SamR1/FitTrackee/archive/v0.1.1-beta.tar.gz
-$ tar -xzf v0.1.1-beta.tar.gz
-$ mv FitTrackee-0.1.1-beta FitTrackee
+$ wget https://github.com/SamR1/FitTrackee/archive/v0.2.0-beta.tar.gz
+$ tar -xzf v0.2.0-beta.tar.gz
+$ mv FitTrackee-0.2.0-beta FitTrackee
 $ cd FitTrackee
 ```
 - Update **Makefile.config** file if needed and copy/paste the **ThunderForest** and **Dark Sky** API keys value in **Makefile.custom.config** file (see example) 
